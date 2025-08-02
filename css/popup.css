@@ -1,0 +1,117 @@
+body {
+  width: 350px;
+  min-height: 400px;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #f5f5f5;
+}
+
+.popup-container {
+  padding: 20px;
+}
+
+h1 {
+  font-size: 20px;
+  margin: 0 0 20px 0;
+  color: #333;
+  text-align: center;
+}
+
+h3 {
+  font-size: 14px;
+  margin: 15px 0 10px 0;
+  color: #555;
+}
+
+.status-section {
+  background-color: #e7f3ff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#status {
+  margin: 0;
+  color: #0070d2;
+  font-weight: 500;
+}
+
+.info-section {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.info-section ol {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #666;
+}
+
+.settings-section {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.settings-section label {
+  display: block;
+  margin: 10px 0;
+  font-size: 13px;
+  color: #666;
+  cursor: pointer;
+}
+
+.settings-section input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#helpBtn {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+#helpBtn:hover {
+  background-color: #e0e0e0;
+}
+
+#refreshBtn {
+  background-color: #0070d2;
+  color: white;
+}
+
+#refreshBtn:hover {
+  background-color: #005fb2;
+}
+
+#injectBtn {
+  background-color: #16a085;
+  color: white;
+}
+
+#injectBtn:hover {
+  background-color: #138a6f;
+}
